@@ -1,0 +1,40 @@
+#titulo{
+  color: blue;
+  font-size: 28px;
+  text-align: center;
+}
+#naai{
+  color: blue;
+  font-size: 28px;
+  text-align: end;
+}
+
+p{
+    color: green;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.amarillo{
+    background-color: yellow;
+    text-align: end;
+}
+
+
+.rojo{
+ background-color: red;
+ color: black;
+ text-align: center;
+}
+
+div{
+    color: black;
+    background-color: green;
+}
+
+p{
+    color: pink;
+}
+
+.azul{
+    background-color: blue;
+}
